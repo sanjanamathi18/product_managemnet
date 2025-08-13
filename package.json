@@ -1,0 +1,22 @@
+{
+  "name": "assingment_2",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest --runInBand"
+  },
+  "author": "sanjana mathiyalagan",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "jest": "^30.0.5",
+    "mysql2": "^3.14.3",
+    "newman": "^6.2.1",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4"
+  }
+}
